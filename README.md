@@ -40,7 +40,7 @@
 # 2021
 
 💡 `Ar nosurge: Ode to an Unborn Star Deluxe`  
-💡 `BIOHAZARD VILLAGE Z Version`  
+💡 `BIOHAZARD VILLAGE Z Version` ✅(日區可送烏)  
 ❌ `Café International` (絕版)  
 💡 `Ciel Nosurge -Ushinawareta Hoshi e Sasagu Uta- DX`  
 ❌ `Deep Insanity ASYLUM` (不可用)  
