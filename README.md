@@ -107,7 +107,7 @@
 `Maggie's Apartment` (CN/JP/HK)  
 ❌ `Minecraft: Story Mode - Season Two` (太貴)  
 ❌ `Otaku's Fantasy` (絕版)  
-💡 `PSYCHO-PASS` ✅
+💡 `PSYCHO-PASS` ✅  
 ❌ `Starlight of Aeons` (絕版)  
 ❌ `Strike Vector EX` (伺服器已關閉)  
 ❌ `Succubus Rem` (絕版)  
